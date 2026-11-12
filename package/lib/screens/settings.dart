@@ -135,6 +135,7 @@ class _AppFooter extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 12),
       child: Column(
+        mainAxisSize: MainAxisSize.min,
         children: [
           if (showVersion)
             FutureBuilder<PackageInfo>(

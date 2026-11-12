@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:torreyana_mob/main.dart';
 import 'package:torreyana_mob/providers/theme.dart';
@@ -16,7 +16,9 @@ Future<void> main() async {
     themeConfig: ThemeConfig.initialize(
       darkTheme: true,
       seedColor: const Color.fromARGB(255, 0, 210, 186),
-      textThemeFunction: GoogleFonts.oxaniumTextTheme,
+      textThemeFunction: ([textTheme]) => (textTheme ?? const TextTheme()).apply(
+        fontFamily: GoogleFonts.oxanium().fontFamily,
+      ),
     ),
   );
 }

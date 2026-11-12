@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart' show Center;
+import 'package:material_ui/material_ui.dart' show Center;
 import 'package:flutter/widgets.dart' show Text;
 import 'package:torreyana_mob/providers/flows.dart';
 import 'package:torreyana_mob/widgets/settings.dart';
